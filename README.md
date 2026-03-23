@@ -1,1 +1,3 @@
 # Student-Record
+
+This project is a basic Student Record Management System developed in the C programming language that helps in managing student information efficiently through a simple console interface. It allows users to perform essential operations such as adding new student records, viewing existing records, searching for a student by ID or name, updating details, and deleting records when needed. The project uses structures to store student data and file handling functions to save and retrieve information, ensuring that data is preserved even after the program is closed. It is designed mainly for beginners to understand core C concepts like structures, functions, loops, and file operations while building a simple real-world application.
